@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17161d" />
+    <meta name="description" content="Portafolio de Anyi Gómez, modelo y actriz en Pereira, Colombia. Pasarela, fotografía, bodypaint, UGC y actuación." />
+    <title>Anyi Gómez | Modelo y actriz</title>
+  </head>
+  <body>
+    <main>
+      <section class="cover" id="inicio">
+        <nav class="masthead" aria-label="Navegación principal">
+          <span class="brand-spacer" aria-hidden="true"></span>
+          <p class="issue">MODEL ARCHIVE<br />ISSUE 01 / 2026</p>
+          <div class="masthead-links"><a class="archive-link" href="#archivo">VER ARCHIVO <span aria-hidden="true">&#8595;</span></a><a class="archive-link" href="#contacto">CONTACTO <span aria-hidden="true">&#8599;</span></a></div>
+        </nav>
+
+        <div class="cover-image-wrap">
+          <img id="cover-image" alt="Anyi Gómez en un evento de moda" fetchpriority="high" />
+          <div class="cover-shade"></div>
+        </div>
+
+        <div class="cover-type">
+          <p class="eyebrow">Colombia / Modelo &amp; creadora</p>
+          <h1><span>ANYI</span><em>Gómez</em></h1>
+          <p class="cover-caption">La presencia como lenguaje.<br />Una colección de imágenes, movimiento y carácter.</p>
+        </div>
+
+        <div class="cover-edge">
+          <span>SCROLL TO EXPLORE</span>
+          <span>01/04</span>
+        </div>
+      </section>
+
+      <section class="manifesto" id="perfil">
+        <p class="section-label">01 / PERFIL</p>
+        <div class="manifesto-copy">
+          <p class="kicker">Sobre Anyi</p>
+          <h2>Presencia, expresión y <i>versatilidad.</i></h2>
+          <p class="body-copy">Soy Anyi Gómez, modelo de pasarela, fotografía, bodypaint y protocolo, creadora de contenido UGC y actriz de teatro y medios audiovisuales. Con más de cinco años de experiencia, participo en proyectos que encuentran en la imagen y la interpretación una forma de expresión. Resido en Pereira y tengo disponibilidad para trabajar en otras ciudades.</p>
+        </div>
+        <div class="manifesto-stats" aria-label="Medidas">
+          <h3>Medidas</h3>
+          <p><span>Estatura</span><strong>1,66 m</strong></p>
+          <p><span>Pecho</span><strong>Por definir</strong></p>
+          <p><span>Cintura</span><strong>Por definir</strong></p>
+          <p><span>Cadera</span><strong>Por definir</strong></p>
+        </div>
+      </section>
+
+      <section class="archive" id="archivo" data-theme="book">
+        <header class="archive-header">
+          <div>
+            <p class="section-label">02 / LOOKBOOK</p>
+            <h2>El archivo<span class="archive-title-dot">.</span></h2>
+          </div>
+          <p class="archive-intro">Explora cada capítulo. Selecciona una imagen para descubrir el look.</p>
+        </header>
+
+        <div class="filters" role="toolbar" aria-label="Filtrar por categoría">
+          <button class="filter is-active" type="button" data-filter="book">Book <span></span></button>
+          <button class="filter" type="button" data-filter="pasarela">Pasarela <span></span></button>
+          <button class="filter" type="button" data-filter="marcas">Marcas y colaboraciones <span></span></button>
+        </div>
+        <div class="archive-tools">
+          <p id="chapter-label">CAPÍTULO ACTUAL / BOOK</p>
+        </div>
+
+        <div class="gallery" id="gallery" aria-live="polite"></div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <p class="section-label">03 / BOOKINGS</p>
+        <div class="contact-grid">
+          <h2>Hagamos que la<br /><i>siguiente imagen</i><br />cuente.</h2>
+          <div class="contact-note">
+            <p>Para editoriales, colaboraciones, campañas y proyectos con intención.</p>
+            <a href="https://wa.me/573144144794" target="_blank" rel="noopener noreferrer">WHATSAPP / 314 414 4794 <span aria-hidden="true">&#8599;</span></a>
+            <a href="https://www.instagram.com/an.yigomez/" target="_blank" rel="noopener noreferrer">INSTAGRAM / @an.yigomez <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+        <footer>
+          <img id="footer-logo" class="footer-logo" alt="Anyi Gómez Model" loading="lazy" />
+          <span>MODEL ARCHIVE</span>
+          <a href="#inicio">VOLVER ARRIBA &#8593;</a>
+        </footer>
+      </section>
+    </main>
+
+    <div class="editorial-cursor" id="editorial-cursor" aria-hidden="true">VER<br />LOOK</div>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada de fotografía">
+      <button class="lightbox-close" type="button" aria-label="Cerrar galería">&#215;</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Imagen anterior">&#8592;</button>
+      <p class="reader-chapter" id="reader-chapter"></p>
+      <figure>
+        <img id="lightbox-image" alt="" />
+        <figcaption>
+          <span class="lightbox-caption-meta"><span id="lightbox-index">01 / 08</span><span id="lightbox-meta"></span></span>
+          <strong class="lightbox-title" id="lightbox-title"></strong>
+          <span class="lightbox-description" id="lightbox-description" aria-live="polite"></span>
+          <span class="swipe-hint">DESLIZA PARA VER MÁS &larr; &rarr;</span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Siguiente imagen">&#8594;</button>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
