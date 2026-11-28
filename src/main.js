@@ -83,6 +83,7 @@ const chapters = {
 };
 
 document.querySelector("#cover-image").src = fashionEvent;
+document.querySelector("#cover-image-mobile").srcset = image("fashionEventMobile");
 document.querySelector("#footer-logo").src = logo;
 
 function updateFilterCounts() {
